@@ -1,0 +1,18 @@
+# Environment variables / Secrets
+.env
+*.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Database files
+*.db
+fact_checker.db
+
+# IDE specific files
+# .vscode/
+.idea/

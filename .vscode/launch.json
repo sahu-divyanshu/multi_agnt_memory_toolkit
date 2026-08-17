@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "incident-demo (Mock Mode)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "multi_agent_memory_toolkit.cli",
+      "args": ["incident-demo", "--verbose"],
+      "cwd": "${workspaceFolder}",
+      "env": { "MOCK_MODE": "1" },
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "incident-demo (Real API, reads .env)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "multi_agent_memory_toolkit.cli",
+      "args": ["incident-demo", "--verbose"],
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "critic-refiner-demo (Mock Mode)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "multi_agent_memory_toolkit.cli",
+      "args": ["critic-refiner-demo", "--verbose"],
+      "cwd": "${workspaceFolder}",
+      "env": { "MOCK_MODE": "1" },
+      "console": "integratedTerminal"
+    }
+  ]
+}
